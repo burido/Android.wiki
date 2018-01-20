@@ -1,0 +1,1 @@
+<android:Background=#000000> kodu xml'e eklenirse #000000 istenilen html renk kodu ile arkaplan rengi değiştirilebilir.
