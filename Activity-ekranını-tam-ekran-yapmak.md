@@ -1,7 +1,3 @@
-Android studio'da yeni proje oluşturduğumuzda aktivity ekranının en üstünde çıkan proje ismi çubuğunu ortadan 
-kaldırır. Uygulamanın tam ekran olarak gösterilmesini sağlar.
+res/values/style.xml' de
 
-aktivity'nin olduğu xml dosyasının 'text' kısmına girip. component layoutları <RelaviteLayout> olarak değiştirilirse
-sorun çözülmüş olur.
-
-Bol kazançlı günlere...
+<style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">       (Light. tan sonrasını NoActionBar yaparsak tam ekran olur.)
